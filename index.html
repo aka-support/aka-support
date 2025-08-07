@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AKA Support Services</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Open+Sans&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Open Sans', sans-serif;
+      background-color: #fdfdfd;
+      color: #1e1e1e;
+    }
+    header {
+      background-color: #0d1b2a;
+      color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      margin: 0;
+    }
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+    }
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1556740738-b6a63e27c4df');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 100px 40px;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 36px;
+      font-family: 'Playfair Display', serif;
+    }
+    .hero p {
+      font-size: 18px;
+      margin-top: 10px;
+    }
+    .cta-button {
+      background-color: #1b263b;
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      font-size: 16px;
+      margin-top: 20px;
+      cursor: pointer;
+    }
+    .services {
+      padding: 60px 40px;
+      background-color: #f7f7f7;
+      text-align: center;
+    }
+    .services h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      margin-bottom: 30px;
+    }
+    .service-card {
+      display: inline-block;
+      width: 250px;
+      background-color: white;
+      padding: 20px;
+      margin: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      border-radius: 10px;
+    }
+    form {
+      max-width: 400px;
+      margin: 40px auto 0 auto;
+      text-align: left;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    .footer {
+      background-color: #0d1b2a;
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AKA Support Services</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+      <a href="#book">Book Appointment</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Finance & Advisory You Can Trust</h2>
+    <p>Expert solutions in VAT, Zakat, and actuarial services tailored for your business success.</p>
+    <button class="cta-button">Book Your Appointment</button>
+  </section>
+
+  <section class="services">
+    <h3>Our Services</h3>
+    <div class="service-card">
+      <h4>VAT Declaration</h4>
+      <p>Ensure accurate and timely VAT compliance with expert advisory.</p>
+    </div>
+    <div class="service-card">
+      <h4>Zakat Declaration</h4>
+      <p>Comprehensive assistance with zakat calculation and reporting.</p>
+    </div>
+    <div class="service-card">
+      <h4>Actuarial Valuation</h4>
+      <p>Professional valuation for employee benefits and liabilities.</p>
+    </div>
+  </section>
+
+  <section class="services" id="book">
+    <h3>Book an Appointment</h3>
+    <form action="https://formspree.io/f/your-form-id" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <input type="tel" name="phone" placeholder="Phone Number" required>
+      <input type="datetime-local" name="appointment_time" required>
+      <textarea name="message" placeholder="Additional Details" rows="4"></textarea>
+      <button type="submit" class="cta-button">Submit</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    &copy; 2025 AKA Support Services. All rights reserved.
+  </footer>
+</body>
+</html>
